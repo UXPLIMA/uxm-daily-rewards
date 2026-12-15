@@ -1,0 +1,75 @@
+name: uxmDailyRewards
+version: '${version}'
+main: com.uxplima.dailyrewards.bootstrap.DailyRewardsPlugin
+loader: com.uxplima.dailyrewards.bootstrap.DailyRewardsLoader
+api-version: '26.2'
+authors: ['UXPLIMA']
+description: 'One reward a day, and a streak that carries a player to bigger ones.'
+website: 'https://www.uxplima.com'
+folia-supported: true
+
+dependencies:
+  server:
+    floodgate:
+      load: BEFORE
+      required: false
+    Geyser-Spigot:
+      load: BEFORE
+      required: false
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+    LuckPerms:
+      load: BEFORE
+      required: false
+    Vault:
+      load: BEFORE
+      required: false
+    VaultUnlocked:
+      load: BEFORE
+      required: false
+    PlayerPoints:
+      load: BEFORE
+      required: false
+    EcoBits:
+      load: BEFORE
+      required: false
+    Treasury:
+      load: BEFORE
+      required: false
+    mcMMO:
+      load: BEFORE
+      required: false
+
+permissions:
+  uxmdailyrewards.language:
+    description: 'Read this plugin in a language of your own.'
+    default: true
+  uxmdailyrewards.admin.language:
+    description: Set or clear the language another player reads
+    default: op
+  uxmdailyrewards.use:
+    description: Open the daily rewards window and claim what is yours
+    default: true
+  uxmdailyrewards.rank.*:
+    description: Every reward rank an operator writes, including the ones added later
+    default: op
+
+  uxmdailyrewards.admin.*:
+    description: Everything an operator does with this plugin
+    default: op
+  uxmdailyrewards.admin.grant:
+    description: Give a player a claim they have not earned
+    default: op
+  uxmdailyrewards.admin.reset:
+    description: Put a player's streak back to the beginning
+    default: op
+  uxmdailyrewards.admin.doctor:
+    description: Ask how this plugin is
+    default: op
+  uxmdailyrewards.admin.version:
+    description: Read the version this server runs
+    default: op
+  uxmdailyrewards.admin.reload:
+    description: Read the configuration and the days again
+    default: op
